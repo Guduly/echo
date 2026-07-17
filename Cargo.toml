@@ -4,3 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+bluer = { version = "0.17.4", features = ["bluetoothd", "serde"] }
+color-eyre = "0.6.5"
+tokio = { version = "1.52.4", features = ["full"] }
